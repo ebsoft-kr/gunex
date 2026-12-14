@@ -6,6 +6,7 @@
 Ollama · vLLM · OpenAI Compatible API
 
 코드 작성부터 서버 점검, 문서 작업, 반복 업무 자동화까지 — GunEx는 개인의 요청을 실행하는 AI 업무 에이전트입니다.
+<img width="700" height="378" alt="gunex-demo" src="https://github.com/user-attachments/assets/074800ff-393b-4e7f-ac7c-84c73bb07a82" />
 
 > ☞ 제품 소개와 무료 다운로드는 회사 홈페이지에서 만나보세요: **[www.ebsoft.kr/gunex](https://www.ebsoft.kr/gunex)** · **[무료 다운로드](https://www.ebsoft.kr/gunex/free)**
 
