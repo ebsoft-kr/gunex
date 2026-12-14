@@ -6,6 +6,8 @@ Ollama · vLLM · OpenAI Compatible API
 
 코드 작성부터 서버 점검, 문서 작업, 반복 업무 자동화까지 — GunEx는 개인의 요청을 실행하는 AI 업무 에이전트입니다.
 
+> ☞ 제품 소개와 무료 다운로드는 회사 홈페이지에서 만나보세요: **[www.ebsoft.kr/gunex](https://www.ebsoft.kr/gunex)** · **[무료 다운로드](https://www.ebsoft.kr/gunex/free)**
+
 ## 다운로드
 
 - [Windows 무료 다운로드](https://github.com/ebsoft-kr/gunex/releases/latest) — 최신 릴리스에서 설치 파일을 받아 바로 설치하세요.
@@ -52,11 +54,16 @@ From writing code and checking servers to document work and repetitive-task auto
 
 ---
 
-## 링크 / Links
+## 회사 소개 / About EBSoft
 
+**이비소프트(EBSoft)**는 기업 업무현장의 AI 자동화 솔루션을 연구·개발하는 소프트웨어 기업입니다. GunEx를 비롯해 SR 관리, 결함 분석, 문서 디지털화 등 기업 업무에 바로 쓰이는 AI 제품을 직접 설계하고 공급합니다.
+
+EBSoft builds enterprise AI automation software, including GunEx, SR management, defect analysis, and document digitization products.
+
+- 회사 홈페이지 / Website: https://www.ebsoft.kr
 - 제품 소개 / Product: https://www.ebsoft.kr/gunex
 - 무료 다운로드 / Free download: https://www.ebsoft.kr/gunex/free
-- 기업용 문의 / Enterprise inquiry: https://www.ebsoft.kr/?service=gunex#contact
+- 기업용(GunEx Enterprise) 문의 / Enterprise inquiry: https://www.ebsoft.kr/?service=gunex#contact
 
 ## 라이선스 / License
 
