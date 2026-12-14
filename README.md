@@ -1,4 +1,5 @@
 # GunEx
+<img width="1652" height="1102" alt="GunEx" src="https://github.com/user-attachments/assets/2f36d5e3-a043-483f-aab7-0ee201ab618c" />
 
 **내 PC에서, 내 LLM으로, 내 업무를 자동화하세요.**
 
