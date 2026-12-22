@@ -23,7 +23,7 @@ Ollama · vLLM · OpenAI Compatible API
 4. **Install**를 눌러 설치를 진행하고, **Finish**로 설치를 마무리합니다.
 5. GunEx를 실행한 뒤 사용할 LLM 연결(Ollama, vLLM, OpenAI Compatible API 중 하나)을 설정하면 바로 업무를 시작할 수 있습니다.
 
-> **중요:** GunEx가 정상 동작하려면 **Microsoft .NET Hosting Bundle**이 함께 설치되어 있어야 합니다. 설치 중에 자동으로 안내되지만, 없는 환경에서는 [Microsoft .NET 다운로드](https://dotnet.microsoft.com/download/dotnet)에서 Hosting Bundle을 받아 설치한 뒤 GunEx를 실행해 주세요.
+> **중요:** GunEx가 정상 동작하려면 **Microsoft .NET Hosting Bundle**이 함께 설치되어 있어야 합니다. 설치 중에 자동으로 안내되지만, 없는 환경에서는 Microsoft 공식 다운로드 페이지 [Download .NET](https://dotnet.microsoft.com/en-us/download/dotnet)에서 사용할 .NET 버전을 선택한 뒤, ASP.NET Core Runtime 항목의 Windows 행에 있는 **Hosting Bundle** 설치 파일을 받아 설치하고 GunEx를 실행해 주세요.
 
 ### 초기 LLM 연결 설정
 
@@ -71,7 +71,7 @@ From writing code and checking servers to document work and repetitive-task auto
 4. Click **Install** and finish the setup with **Finish**.
 5. Launch GunEx and configure your LLM connection (Ollama, vLLM, or any OpenAI Compatible API) to start working right away.
 
-> **Important:** GunEx requires the **Microsoft .NET Hosting Bundle** to run properly. The installer will guide you if it is missing; otherwise, download the Hosting Bundle from the [Microsoft .NET download page](https://dotnet.microsoft.com/download/dotnet), install it, and then launch GunEx.
+> **Important:** GunEx requires the **Microsoft .NET Hosting Bundle** to run properly. The installer will guide you if it is missing; otherwise, go to the official Microsoft [Download .NET](https://dotnet.microsoft.com/en-us/download/dotnet) page, pick the .NET version you need, and under ASP.NET Core Runtime download the **Hosting Bundle** installer from the Windows row, install it, and then launch GunEx.
 
 ### First-time LLM connection
 
